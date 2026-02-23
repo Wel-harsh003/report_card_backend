@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace StudentReportCard.Models
+{
+    public partial class TaskItem
+    {
+        public int Id { get; set; }
+        public string Title { get; set; } = null!;
+        public string? Description { get; set; }
+        public string? Status { get; set; }
+        public string? Priority { get; set; }
+        public DateTime? DueDate { get; set; }
+        public int UserId { get; set; }
+        public DateTime? CreatedAt { get; set; }
+
+        public virtual User User { get; set; } = null!;
+    }
+}
